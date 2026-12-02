@@ -1,0 +1,2 @@
+# Zendico files must keep LF: the file round-trips byte-for-byte through serializeFile.
+* text=auto eol=lf

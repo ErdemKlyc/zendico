@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node (no dependencies, but just in case)
+node_modules/
+
+# Local Claude Code settings
+.claude/settings.local.json
+
+# Local dev-team tooling and working notes (kept out of the public repo)
+.claude/
+CLAUDE.md
+docs/reviews/
+docs/specs/zendico-dashboard.md
